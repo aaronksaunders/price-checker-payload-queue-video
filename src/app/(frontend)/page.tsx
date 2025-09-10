@@ -1,3 +1,12 @@
+/**
+ * @fileoverview Home Page Component
+ * @description The main landing page for the cryptocurrency price tracker application.
+ * Displays welcome message and navigation links to admin panel and documentation.
+ *
+ * @author Price Tracker Team
+ * @version 1.0.0
+ */
+
 import { headers as getHeaders } from 'next/headers.js'
 import Image from 'next/image'
 import { getPayload } from 'payload'
@@ -7,12 +16,29 @@ import { fileURLToPath } from 'url'
 import config from '@/payload.config'
 import './styles.css'
 
+/**
+ * Home Page Component
+ * @description Renders the main landing page with user authentication check.
+ * Shows personalized welcome message for authenticated users and provides navigation links.
+ *
+ * @returns {Promise<JSX.Element>} Home page JSX
+ */
 export default async function HomePage() {
+  /**
+   * Authentication Check
+   * @description Retrieves user authentication status from request headers.
+   * Used to personalize the welcome message and show appropriate content.
+   */
   const headers = await getHeaders()
   const payloadConfig = await config
   const payload = await getPayload({ config: payloadConfig })
   const { user } = await payload.auth({ headers })
 
+  /**
+   * Development File URL
+   * @description Creates a VS Code file URL for easy development navigation.
+   * Allows developers to quickly open the source file from the browser.
+   */
   const fileURL = `vscode://file/${fileURLToPath(import.meta.url)}`
 
   return (
