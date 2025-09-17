@@ -2,6 +2,8 @@
 
 A comprehensive demonstration application showcasing Payload CMS 3.x's advanced features, particularly the **Jobs Queue system** for scheduled background processing. This project serves as a practical example of building real-world applications with Payload's powerful scheduling and task management capabilities.
 
+[See YouTube Video](https://youtu.be/obCRDtkiaGo)
+
 ## 🎯 Why This Project?
 
 This cryptocurrency price tracker was specifically designed to demonstrate Payload CMS's most powerful and often underutilized features. While the use case is practical, the primary goal is educational:
