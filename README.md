@@ -482,13 +482,14 @@ pnpm run migrate:up
 
 This project is licensed under the MIT License.
 
-## 🆘 Support
+## Author
 
-For questions or issues:
+Created by Aaron K. Saunders
 
-- Check the [Payload CMS Documentation](https://payloadcms.com/docs)
-- Open an issue in this repository
-- Join the [Payload Discord](https://discord.com/invite/payload)
+- 🎥 [YouTube Channel](https://www.youtube.com/channel/UCMCcqbJpyL3LAv3PJeYz2bg/)
+- 🐦 [Twitter](https://x.com/aaronksaunders)
+- 💼 [LinkedIn](https://www.linkedin.com/in/aaronksaunders/)
+- 🌐 [GitHub](https://github.com/aaronksaunders)
 
 ## 📖 Additional Resources
 
